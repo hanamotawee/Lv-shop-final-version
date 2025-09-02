@@ -1,0 +1,188 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    min-height:100vh;
+    /* display:flex;
+    justify-content:center;
+    align-items:center; */
+    background:url(media/background.jpg);
+    animation:gradientBG 15s ease infinite;
+    overflow:hidden;
+}
+@keyframes gradientBG{
+    0%{background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position:0% 50%;}
+}
+#head a:hover{
+    transform: translateY(-3px);
+}
+#head{
+    display:flex;
+    justify-content: space-between;
+}
+#d1{
+    display: flex;
+    gap:40px;
+    position: relative;
+    top:20px;
+    right:10px;
+}
+#head img{
+    width:250px;
+    position: relative;
+    bottom:56px;
+    right:40px;
+}
+#head a{
+    text-decoration: none;
+    color: white;
+    font-size:20px;
+    transition: all 0.3s ease;
+}
+#glass{
+    position: relative;
+    bottom:80px;
+    width: 380px;
+    padding:40px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background:rgba(255,255,255,0.1);
+    border:1px solid rgba(255,255,255,0.4);
+    box-shadow:0 25px 45px rgba(0,0,0,0.4);
+    z-index:10;
+    overflow: hidden;
+}
+#glass::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:rgba(255,255,255,0.05);
+    transform: skewX(-15deg);
+    transition:0.5s;
+    pointer-events: none;
+}
+#glass:hover::before{
+    left:120%;
+}
+#glass h2{
+    color:#fff;
+    font-size:28px;
+    font-weight:600;
+    text-align:center;
+    letter-spacing: 1px;
+    margin-bottom:40px;
+    text-shadow:0 2px 4px rgba(0,0,0,0.2);
+}
+#input{
+    position: relative;
+    margin-bottom: 30px;
+}
+#input input{
+    width:100%;
+    padding:15px 20px;
+    background:rgba(255,255,255,0.2);
+    border:none;
+    outline:none;
+    border-radius: 35px;
+    font-size:16px;
+    color: #fff;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+#input input::placeholder{
+    color:rgba(255,255,255,0.7);
+}
+#input input:focus{
+    background:rgba(255,255,255,0.3);
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+#input label{
+    position: absolute;
+    top:50%;
+    left:20px;
+    transform:translateY(-50%);
+    color:rgba(255,255,255,0.8);
+    font-size:16px;
+    pointer-events:none;
+    transition:all 0.3s ease;
+}
+#input input:focus + label ,
+#input input:valid + label {
+    top:0;
+    left:15px;
+    font-size:12px;
+    background:rgba(255,255,255,0.2);
+    padding:2px 8px;
+    border-radius:10px;
+    color:#fff;
+}
+#remmber{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom:25px;
+    font-size:14px;
+    color:rgba(255,255,255,0.8);
+}
+#remmber label{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+#remmber input{
+    margin-right:8px;
+    accent-color:#fff;
+}
+#remmber a{
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+#remmber a:hover{
+    text-decoration: underline;
+}
+#login{
+    display: block;
+    text-decoration: none;
+    text-align:center;
+    width:100%;
+    padding:15px;
+    background: rgba(255,255,255,0.3);
+    border: none;
+    outline:none;
+    border-radius:35px;
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    cursor: pointer;
+    transition:all 0.3s ease;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+#login:hover{
+    background:rgba(255,255,255,0.4);
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+#register{
+    text-align: center;
+    margin-top:25px;
+    color:rgba(255,255,255,0.8);
+    font-size:14px;
+}
+#register a{
+    color: #fff;
+    font-weight:600;
+    text-decoration:none;
+    transition:all 0.3s ease;
+}
+#register a:hover{
+    text-decoration: underline;
+}

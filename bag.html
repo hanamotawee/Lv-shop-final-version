@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bag.css">
+</head>
+<body>
+    <div id="head">
+        <img src="media/logo.png">
+        <div id="d1">
+            <a href="#">ABOUT US</a>
+            <a href="#">CONTACT</a>
+        </div>
+    </div>
+    <center>
+        <h1>Bags</h1>
+    </center>
+    <div id="main">
+        <section class="product">
+            <img src="media/Screenshot 2025-09-01 022426.png">
+            <h3>270$</h3>
+            <div class="action">
+                <button onclick="addtocart('prod 1','media/Screenshot 2025-09-01 022426.png',this)">+</button>
+                <span class="count">0</span>
+            </div>
+        </section>
+        <section class="product">
+            <img src="media/Screenshot 2025-09-01 022540.png">
+            <h3>280$</h3>
+            <div class="action">
+                <button onclick="addtocart('prod 2','media/Screenshot 2025-09-01 022540.png',this)">+</button>
+                <span class="count">0</span>
+            </div>
+        </section>
+        <section class="product">
+            <img src="media/Screenshot 2025-09-01 022759.png">
+            <h3>320$</h3>
+            <div class="action">
+                <button onclick="addtocart('prod 3','media/Screenshot 2025-09-01 022759.png',this)">+</button>
+                <span class="count">0</span>
+            </div>
+        </section>
+        <section class="product">
+            <img src="media/Screenshot 2025-09-01 022507.png">
+            <h3>270$</h3>
+            <div class="action">
+                <button onclick="addtocart('prod 4','media/Screenshot 2025-09-01 022507.png',this)">+</button>
+                <span class="count">0</span>
+            </div>
+        </section>
+        <section class="product">
+            <img src="media/Screenshot 2025-09-01 022633.png">
+            <h3>250$</h3>
+            <div class="action">
+                <button onclick="addtocart('prod 5','media/Screenshot 2025-09-01 022633.png',this)">+</button>
+                <span class="count">0</span>
+            </div>
+        </section>
+    </div>
+    <div id="cartIcon">🛍️</div>
+    <div id="cartPopup"></div>
+    <center>
+        <a href="thank.html" id="a1">Complete Purchase</a>
+    </center>
+    <script>
+        let cart = {};
+        function addtocart(name, img, btn) {
+            if (cart[name]) {
+                cart[name].count++;
+            } else {
+                cart[name] = { image: img, count: 1 };
+            }
+            const counterSpan = btn.parentElement.querySelector(".count");
+            counterSpan.textContent = cart[name].count;
+            displayCart();
+        }
+        function displayCart() {
+            const popup = document.getElementById("cartPopup");
+            popup.innerHTML = "";
+            for (let product in cart) {
+                const itemDiv = document.createElement("div");
+                itemDiv.classList.add("cart-item");
+                const img = document.createElement("img");
+                img.src = cart[product].image;
+                const span = document.createElement("span");
+                span.textContent = `${cart[product].count}`;
+                itemDiv.appendChild(img);
+                itemDiv.appendChild(span);
+                popup.appendChild(itemDiv);
+
+            }
+        }
+        document.getElementById("cartIcon").addEventListener("click", () => {
+        const popup = document.getElementById("cartPopup");
+        popup.style.display = popup.style.display === "block" ? "none" : "block";
+        });
+    </script>
+</body>
+</html>

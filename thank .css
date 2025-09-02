@@ -1,0 +1,48 @@
+body{
+    background:url(media/Screenshot\ 2025-09-02\ 100419.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+a:hover{
+    transform: translateY(-3px);
+}
+#head{
+    display:flex;
+    justify-content: space-between;
+}
+#d1{
+    display: flex;
+    gap:40px;
+    position: relative;
+    top:20px;
+    right:10px;
+}
+#head img{
+    width:250px;
+    position: relative;
+    bottom:56px;
+    right:40px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size:20px;
+    transition: all 0.3s ease;
+}
+#a2{
+    text-decoration: none;
+    border:1px solid gray;
+    border-radius:30px;
+    padding:7px;
+    background:gray;
+    color: white;
+    font-size:25px;
+    font-weight:bold;
+    box-shadow:0 0 15px #444;
+    cursor: pointer;              
+    transition: all 0.3s ease; 
+    position: relative;
+    top:380px;
+    left:660px ;
+}

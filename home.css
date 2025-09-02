@@ -1,0 +1,52 @@
+body{
+    background-image:url("media/Screenshot\ 2025-08-31\ 230915.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size:20px;
+    transition: all 0.3s ease;
+}
+#head{
+    display:flex;
+    justify-content: space-between;
+}
+#d1{
+    display: flex;
+    gap:40px;
+    position: relative;
+    top:20px;
+    right:10px;
+}
+#head img{
+    width:250px;
+    position: relative;
+    bottom:56px;
+    right:40px;
+}
+#a1{
+    text-decoration: none;
+    border:1px solid gray;
+    border-radius:30px;
+    padding:7px;
+    background:gray;
+    color: white;
+    font-size:25px;
+    font-weight:bold;
+    box-shadow:0 0 15px #444;
+    cursor: pointer;              
+    transition: all 0.3s ease; 
+    position: relative;
+    top:560px;
+    left:1050px ;
+}
+#a1:hover {
+  transform: translateY(-15px);
+  box-shadow:0 0 30px #444;
+}
+a:hover{
+    transform: translateY(-3px);
+}
